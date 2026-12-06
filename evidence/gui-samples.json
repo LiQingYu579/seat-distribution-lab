@@ -1,0 +1,128 @@
+{
+    "browser":  "Chromium",
+    "load_test_window_seconds":  60,
+    "notes":  {
+                  "send_to_color_ms":  "Milliseconds from sending booking POST to observing the seat change color.",
+                  "ack_to_color_ms":  "Milliseconds from receiving a success reply to observing the seat change color.",
+                  "gui_median_payload_bytes":  "Median recorded response-body size for GUI state requests."
+              },
+    "u100k_original_gui":  {
+                               "samples":  9,
+                               "ack_to_color_ms":  [
+                                                       491,
+                                                       401,
+                                                       280,
+                                                       926,
+                                                       551,
+                                                       275,
+                                                       546,
+                                                       427,
+                                                       460
+                                                   ],
+                               "send_to_color_ms":  [
+                                                        552,
+                                                        432,
+                                                        334,
+                                                        987,
+                                                        630,
+                                                        309,
+                                                        611,
+                                                        543,
+                                                        567
+                                                    ],
+                               "slow_over_1000_send":  0,
+                               "gui_median_payload_bytes":  3668896,
+                               "gui_updates_in_window":  88,
+                               "users":  100000,
+                               "seats":  90000,
+                               "concurrency":  128,
+                               "successes":  38684,
+                               "late":  0,
+                               "min_ram_mib":  1266.0
+                           },
+    "u330k_original_gui_repeat":  {
+                                      "samples":  9,
+                                      "ack_to_color_ms":  [
+                                                              2733,
+                                                              2602,
+                                                              1307,
+                                                              1245,
+                                                              2504,
+                                                              2520,
+                                                              2776,
+                                                              2663,
+                                                              2723
+                                                          ],
+                                      "send_to_color_ms":  [
+                                                               2843,
+                                                               2873,
+                                                               1401,
+                                                               1452,
+                                                               2691,
+                                                               2805,
+                                                               3005,
+                                                               2895,
+                                                               3004
+                                                           ],
+                                      "slow_over_1000_send":  9,
+                                      "gui_median_payload_bytes":  12549898,
+                                      "gui_updates_in_window":  37,
+                                      "users":  330000,
+                                      "seats":  297000,
+                                      "concurrency":  256,
+                                      "successes":  16418,
+                                      "late":  0,
+                                      "min_ram_mib":  1772.4
+                                  },
+    "u330k_compact_gui":  {
+                              "samples":  9,
+                              "ack_to_color_ms":  [
+                                                      403,
+                                                      171,
+                                                      299,
+                                                      428,
+                                                      41,
+                                                      289,
+                                                      280,
+                                                      308,
+                                                      400
+                                                  ],
+                              "send_to_color_ms":  [
+                                                       528,
+                                                       228,
+                                                       365,
+                                                       485,
+                                                       104,
+                                                       317,
+                                                       399,
+                                                       436,
+                                                       549
+                                                   ],
+                              "slow_over_1000_send":  0,
+                              "gui_median_payload_bytes":  297027,
+                              "gui_updates_in_window":  132,
+                              "users":  330000,
+                              "seats":  297000,
+                              "concurrency":  256,
+                              "successes":  57645,
+                              "late":  124,
+                              "min_ram_mib":  2153.1
+                          },
+    "compact_gui_320_seat_check":  {
+                                       "samples":  [
+                                                       {
+                                                           "seat":  "0001",
+                                                           "update_ms":  186
+                                                       },
+                                                       {
+                                                           "seat":  "0160",
+                                                           "update_ms":  249
+                                                       },
+                                                       {
+                                                           "seat":  "0320",
+                                                           "update_ms":  256
+                                                       }
+                                                   ],
+                                       "summary":  "总数 320，空闲 317，已占用 3"
+                                   }
+}
